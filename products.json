@@ -1,0 +1,146 @@
+[
+    {
+        "id": 1,
+        "name": "Velvet Crimson",
+        "price": 45.00,
+        "category": "roses",
+        "image": "assets/rose.jpg",
+        "description": "Deep red roses with a velvet texture."
+    },
+    {
+        "id": 2,
+        "name": "White Elegance",
+        "price": 38.00,
+        "category": "lilies",
+        "image": "assets/lily.jpg",
+        "description": "Pure white lilies for a sophisticated look."
+    },
+    {
+        "id": 3,
+        "name": "Spring Meadow",
+        "price": 52.00,
+        "category": "tulips",
+        "image": "assets/tulip.jpg",
+        "description": "A vibrant mix of spring tulips."
+    },
+    {
+        "id": 4,
+        "name": "Sunny Brilliance",
+        "price": 34.00,
+        "category": "sunflowers",
+        "image": "https://images.unsplash.com/photo-1469115733388-7589688129a0?auto=format&fit=crop&q=80&w=800",
+        "description": "Bright, stunning sunflowers that radiate warmth."
+    },
+    {
+        "id": 5,
+        "name": "Lavender Dream",
+        "price": 48.00,
+        "category": "seasonal",
+        "image": "assets/seasonal.jpg",
+        "description": "A dreamy arrangement with lavender tones."
+    },
+    {
+        "id": 6,
+        "name": "Golden Fields",
+        "price": 42.00,
+        "category": "sunflowers",
+        "image": "https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&q=80&w=800",
+        "description": "Warm golden sunflowers."
+    },
+    {
+        "id": 7,
+        "name": "Pure Bliss",
+        "price": 55.00,
+        "category": "lilies",
+        "image": "https://images.unsplash.com/photo-1544833008-cd2f66ce78ec?auto=format&fit=crop&q=80&w=800",
+        "description": "Pure white lilies that symbolize serenity and bliss."
+    },
+    {
+        "id": 8,
+        "name": "Pastel Whisper",
+        "price": 39.00,
+        "category": "tulips",
+        "image": "assets/tulip1.jpg",
+        "description": "Soft pastel tulips."
+    },
+    {
+        "id": 9,
+        "name": "Blue Orchid",
+        "price": 85.00,
+        "category": "orchids",
+        "image": "assets/orchid2.jpg",
+        "description": "Exotic blue orchids."
+    },
+    {
+        "id": 10,
+        "name": "Morning Dew",
+        "price": 29.00,
+        "category": "roses",
+        "image": "assets/rose1.jpg",
+        "description": "Fresh roses with a morning glow."
+    },
+    {
+        "id": 11,
+        "name": "Enchanted Night",
+        "price": 62.00,
+        "category": "roses",
+        "image": "assets/rose2.jpg",
+        "description": "Dark, mysterious night roses."
+    },
+    {
+        "id": 12,
+        "name": "Starlight Gold",
+        "price": 46.00,
+        "category": "lilies",
+        "image": "https://images.unsplash.com/photo-1518709382021-996913c7a0ca?auto=format&fit=crop&q=80&w=800",
+        "description": "Golden lilies that shine like stars."
+    },
+    {
+        "id": 13,
+        "name": "Rainbow Fusion",
+        "price": 44.00,
+        "category": "tulips",
+        "image": "assets/tulip2.jpg",
+        "description": "A colorful mix of tulips."
+    },
+    {
+        "id": 14,
+        "name": "Autumn Ember",
+        "price": 38.00,
+        "category": "sunflowers",
+        "image": "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&q=80&w=800",
+        "description": "Warm, ember-toned blooms for an autumn feel."
+    },
+    {
+        "id": 15,
+        "name": "Snowcap Elegance",
+        "price": 92.00,
+        "category": "orchids",
+        "image": "assets/orchid1.jpg",
+        "description": "Elegant white orchids."
+    },
+    {
+        "id": 16,
+        "name": "Morning Mist",
+        "price": 54.00,
+        "category": "seasonal",
+        "image": "assets/seas.jpg",
+        "description": "Refreshing seasonal arrangement."
+    },
+    {
+        "id": 17,
+        "name": "Peach Sorbet",
+        "price": 49.00,
+        "category": "roses",
+        "image": "assets/rose4.jpg",
+        "description": "Soft peach-colored roses."
+    },
+    {
+        "id": 18,
+        "name": "Golden Millets",
+        "price": 43.00,
+        "category": "seasonal",
+        "image": "https://images.unsplash.com/photo-1516048015710-7a3b4c169351?auto=format&fit=crop&q=80&w=800",
+        "description": "Elegant golden millet stalks for a rustic touch."
+    }
+]

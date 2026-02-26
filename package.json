@@ -1,0 +1,20 @@
+{
+  "name": "e-commerce-mini",
+  "version": "1.0.0",
+  "description": "A beautiful, modern e-commerce website for a flower shop, built with HTML, CSS, and JavaScript. This project features a complete multi-page application with product catalog, checkout flow, and responsive design.",
+  "main": "script.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.97.0",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
